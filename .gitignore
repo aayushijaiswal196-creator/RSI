@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.env
+trading.db
+trading.db-journal
+
+# Node
+node_modules/
+dist/
+.vite/
+*.log
+
+# Editor
+.idea/
+.vscode/
+.DS_Store
